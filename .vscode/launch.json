@@ -1,0 +1,49 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Express Backend (Node.js)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/backend",
+      "program": "${workspaceFolder}/backend/server.js",
+      "restart": true,
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}/backend/.env"
+    },
+    {
+      "name": "Debug FastAPI Backend (Python)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/backend",
+      "program": "${workspaceFolder}/backend/start_server.py",
+      "python": "${workspaceFolder}/backend/venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}/backend/.env"
+    },
+    {
+      "name": "Debug React Frontend (Chrome)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/frontend",
+      "preLaunchTask": "Start React Frontend"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Launch Full App (Express Backend + React Frontend)",
+      "configurations": [
+        "Debug Express Backend (Node.js)",
+        "Debug React Frontend (Chrome)"
+      ]
+    },
+    {
+      "name": "Launch Full App (FastAPI Backend + React Frontend)",
+      "configurations": [
+        "Debug FastAPI Backend (Python)",
+        "Debug React Frontend (Chrome)"
+      ]
+    }
+  ]
+}
