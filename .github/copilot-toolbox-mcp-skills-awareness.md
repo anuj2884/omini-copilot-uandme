@@ -1,6 +1,6 @@
 # GitHub Copilot Toolbox — MCP & Skills awareness
 
-_Generated: 2026-12-17T09:29:14.216Z_
+_Generated: 2026-12-18T07:30:43.645Z_
 
 ## How to use this report
 
